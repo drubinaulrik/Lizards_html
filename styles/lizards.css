@@ -1,0 +1,41 @@
+#hullok{
+    font-size: larger;
+}
+.nav-link{
+    color: green;
+}
+.nav-link:hover{
+    color: green;
+}
+h1{
+    color: green;
+    text-align: center;
+    padding-top: 20px;
+}
+.list{
+    color: green;
+}
+.zold{
+    color: green;
+}
+#gomb{
+    color: green;
+}
+.card-body{
+    text-align: justify;
+}
+body{
+    background-color: gray;
+}
+.container{
+    background-color: white;
+}
+.listaa{
+    padding-bottom: 15px;
+}
+.navbar-nav{
+    padding: 7px;
+}
+.card-footer{
+    padding-bottom: 20px;
+}
